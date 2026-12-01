@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Propuesta de Diseño de Pintura · Fachada y puertas</title>
+  <meta name="description" content="Propuesta de pintura y acabados para la fachada y las puertas de una vivienda familiar, con recomendaciones para Tacna.">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <!-- ===== Navegación ===== -->
+  <header class="barra">
+    <a class="marca" href="#inicio">Fachada <span>· Vivienda familiar</span></a>
+    <button type="button" class="menu-boton" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav id="menu" aria-label="Secciones">
+      <a href="#introduccion">Introducción</a>
+      <a href="#opcion1">Opción 1</a>
+      <a href="#opcion2">Opción 2</a>
+      <a href="#comparativa">Comparativa</a>
+      <a href="#tacna">Pintura en Tacna</a>
+      <a href="#compra">Compra</a>
+      <a href="#conclusion">Conclusión</a>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <!-- ===== Portada con visor por opción y hora ===== -->
+    <section id="inicio" class="portada">
+      <div class="portada-texto">
+        <h1>Propuesta de Diseño de Pintura</h1>
+        <p class="subtitulo">Fachada y puertas de vivienda familiar</p>
+        <p>Visualización en 3D: mediodía, atardecer y noche.</p>
+
+        <div class="selector" data-grupo="opcion" role="group" aria-label="Elegir opción">
+          <button type="button" data-valor="1" aria-pressed="true"><b>Opción 1</b>Blanco y grafito
+            <span class="tira"><i style="--c:#EDEEF0"></i><i style="--c:#6B6E74"></i><i style="--c:#383E44"></i></span></button>
+          <button type="button" data-valor="2" aria-pressed="false"><b>Opción 2</b>Blanco, madera y verde
+            <span class="tira"><i style="--c:#F0F0EE"></i><i style="--c:#A27F65"></i><i style="--c:#84644B"></i></span></button>
+        </div>
+        <div class="selector selector--hora" data-grupo="hora" role="group" aria-label="Elegir momento del día">
+          <button type="button" data-valor="de_dia" aria-pressed="true">Mediodía</button>
+          <button type="button" data-valor="atardecer" aria-pressed="false">Atardecer</button>
+          <button type="button" data-valor="de_noche" aria-pressed="false">Noche</button>
+        </div>
+
+        <dl class="ficha">
+          <div><dt>Preparado para</dt><dd>Orestes Jinchuna</dd></div>
+          <div><dt>Fecha</dt><dd><time datetime="2026-11-30">30 de noviembre de 2026</time></dd></div>
+        </dl>
+      </div>
+      <figure class="visor">
+        <img id="visor-img" src="img/Opcion_01_de_dia.jpg" width="896" height="1195" alt="Render de la Opción 1 en mediodía">
+        <figcaption id="visor-pie" aria-live="polite">Opción 1 · Mediodía</figcaption>
+      </figure>
+    </section>
+
+    <!-- ===== 1. Introducción ===== -->
+    <section id="introduccion" class="seccion">
+      <h2><span>1</span>Introducción</h2>
+      <p class="entrada">Este documento presenta dos propuestas de pintura y acabados para la fachada y las puertas de la vivienda familiar, visualizadas en 3D. Los colores de cada opción se tomaron directamente de los renders (muestreo de la imagen) y se asociaron con <strong>códigos comerciales</strong> de la carta Sherwin-Williams, para que puedan pedirse en una tienda de pinturas.</p>
+      <div class="dos">
+        <div class="tarjeta">
+          <h3>Condiciones actuales</h3>
+          <ul>
+            <li>Fachada de tres niveles con balcón de baranda de vidrio y acero.</li>
+            <li>Zócalo en revestimiento gris tipo mármol en el primer nivel.</li>
+            <li>Tres accesos metálicos: dos portones y una puerta peatonal.</li>
+          </ul>
+        </div>
+        <div class="tarjeta">
+          <h3>Criterios de diseño</h3>
+          <ul>
+            <li>Armonía entre muros, zócalo, puertas y elementos de remate.</li>
+            <li>Buena lectura del color a distintas horas del día.</li>
+            <li>Pinturas lavables y resistentes a sol, lluvia y polvo.</li>
+            <li>Facilidad de mantenimiento.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 2. Opción 1 ===== -->
+    <section id="opcion1" class="seccion">
+      <h2><span>2</span>Opción 1: Blanco mármol y grafito</h2>
+      <ul class="chips"><li><i style="--c:#EDEEF0"></i>Blanco mármol</li><li><i style="--c:#6B6E74"></i>Gris piedra</li><li><i style="--c:#383E44"></i>Grafito</li><li><i style="--c:#4B382C"></i>Madera oscura</li></ul>
+      <p class="entrada"><strong>Concepto.</strong> Paneles blancos con veteado tipo mármol en los niveles superiores, zócalo gris piedra en planta baja y puertas en grafito oscuro. El cielo raso del volado y del balcón es de tono madera oscura, que aporta calidez al conjunto. La imagen muestra una fachada sobria, elegante y de mucho contraste.</p>
+      <h3>Paleta y códigos comerciales</h3>
+      <div class="tabla-marco">
+        <table class="paleta">
+          <caption>Paleta de la Opción 1. La columna de color muestra el tono tomado del render.</caption>
+          <thead><tr><th scope="col">Tono del render</th><th scope="col">Elemento</th><th scope="col">Color y código comercial</th><th scope="col">HEX oficial</th><th scope="col">Observación</th></tr></thead>
+          <tbody>
+            <tr>
+              <td data-label="Tono del render"><span class="muestra" style="--c:#EDEEF0" role="img" aria-label="Tono del render #EDEEF0"></span><code class="muestra-hex">#EDEEF0</code></td>
+              <th scope="row">Paneles y muros superiores</th>
+              <td data-label="Color y código">Blanco: <button type="button" class="codigo" data-copiar="SW 7005" title="Copiar SW 7005">SW 7005</button> <strong>Pure White</strong> (alterna: <button type="button" class="codigo" data-copiar="SW 7006" title="Copiar SW 7006">SW 7006</button> Extra White)</td>
+              <td data-label="HEX oficial"><span class="sin-hex">—</span><span class="hex hex--extra"><i style="--c:#EDECE6"></i><code>#EDECE6</code><sup>*</sup></span></td>
+              <td data-label="Observación">El efecto mármol de la imagen es revestimiento (porcelanato o piedra sinterizada); en pintura se logra el tono, no el veteado.</td>
+            </tr>
+            <tr>
+              <td data-label="Tono del render"><span class="muestra" style="--c:#6B6E74" role="img" aria-label="Tono del render #6B6E74"></span><code class="muestra-hex">#6B6E74</code></td>
+              <th scope="row">Zócalo planta baja</th>
+              <td data-label="Color y código">Gris piedra: <button type="button" class="codigo" data-copiar="SW 7019" title="Copiar SW 7019">SW 7019</button> <strong>Gauntlet Gray</strong></td>
+              <td data-label="HEX oficial"><span class="hex"><i style="--c:#78736E"></i><code>#78736E</code></span></td>
+              <td data-label="Observación">Referencia de tono; en la imagen es revestimiento gris.</td>
+            </tr>
+            <tr>
+              <td data-label="Tono del render"><span class="muestra" style="--c:#383E44" role="img" aria-label="Tono del render #383E44"></span><code class="muestra-hex">#383E44</code></td>
+              <th scope="row">Puertas y portones</th>
+              <td data-label="Color y código">Grafito: <button type="button" class="codigo" data-copiar="SW 7069" title="Copiar SW 7069">SW 7069</button> <strong>Iron Ore</strong></td>
+              <td data-label="HEX oficial"><span class="hex"><i style="--c:#434341"></i><code>#434341</code></span></td>
+              <td data-label="Observación">Esmalte para metal. Es el código más cercano al grafito del render.</td>
+            </tr>
+            <tr>
+              <td data-label="Tono del render"><span class="muestra" style="--c:#4B382C" role="img" aria-label="Tono del render #4B382C"></span><code class="muestra-hex">#4B382C</code></td>
+              <th scope="row">Cielo raso de madera oscura</th>
+              <td data-label="Color y código">Marrón oscuro: <button type="button" class="codigo" data-copiar="SW 6076" title="Copiar SW 6076">SW 6076</button> <strong>Turkish Coffee</strong></td>
+              <td data-label="HEX oficial"><span class="hex"><i style="--c:#4D3930"></i><code>#4D3930</code></span></td>
+              <td data-label="Observación">Solo si se pinta; en la imagen es revestimiento tipo madera.</td>
+            </tr>
+            <tr>
+              <td data-label="Tono del render"><span class="muestra" style="--c:#EDEEF0" role="img" aria-label="Tono del render #EDEEF0"></span><code class="muestra-hex">#EDEEF0</code></td>
+              <th scope="row">Marcos de ventana</th>
+              <td data-label="Color y código">Blanco: <button type="button" class="codigo" data-copiar="SW 7005" title="Copiar SW 7005">SW 7005</button> <strong>Pure White</strong></td>
+              <td data-label="HEX oficial"><span class="sin-hex">—</span><span class="hex hex--extra"><i style="--c:#EDECE6"></i><code>#EDECE6</code><sup>*</sup></span></td>
+              <td data-label="Observación">Esmalte o poliuretano satinado.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="nota">Toque un código para copiarlo. <sup>*</sup> HEX añadido en esta web (no figura en el documento original), según la ficha en línea de Sherwin-Williams.</p>
+      <h3>Visualizaciones en 3D</h3>
+      <div class="galeria">
+        <figure>
+          <button type="button" class="ampliar" data-grande="img/Opcion_01_de_dia.jpg" data-titulo="Opción 1 · Mediodía">
+            <img src="img/Opcion_01_de_dia.jpg" width="896" height="1195" loading="lazy" alt="Render de la Opción 1 en mediodía">
+          </button>
+          <figcaption><strong>Mediodía</strong>Luz solar directa; el blanco resalta frente al grafito.</figcaption>
+        </figure>
+        <figure>
+          <button type="button" class="ampliar" data-grande="img/Opcion_01_atardecer.jpg" data-titulo="Opción 1 · Atardecer">
+            <img src="img/Opcion_01_atardecer.jpg" width="896" height="1200" loading="lazy" alt="Render de la Opción 1 en atardecer">
+          </button>
+          <figcaption><strong>Atardecer</strong>Luz cálida; el cielo raso madera gana protagonismo.</figcaption>
+        </figure>
+        <figure>
+          <button type="button" class="ampliar" data-grande="img/Opcion_01_de_noche.jpg" data-titulo="Opción 1 · Noche">
+            <img src="img/Opcion_01_de_noche.jpg" width="896" height="1200" loading="lazy" alt="Render de la Opción 1 en noche">
+          </button>
+          <figcaption><strong>Noche</strong>Iluminación artificial; los focos marcan el volado.</figcaption>
+        </figure>
+      </div>
+      <p class="pie">Opción 1 en tres momentos del día. Toque una imagen para ampliarla.</p>
+      <h3>Valoración</h3>
+      <div class="dos">
+        <div class="tarjeta tarjeta--si"><h4>Ventajas</h4><ul><li>Imagen elegante y limpia.</li><li>El grafito en puertas disimula el desgaste.</li><li>Colores neutros que combinan con casi todo.</li></ul></div>
+        <div class="tarjeta tarjeta--ojo"><h4>Consideraciones</h4><ul><li>El blanco requiere limpieza periódica.</li><li>El efecto mármol exige revestimiento, no solo pintura.</li></ul></div>
+      </div>
+    </section>
+
+    <!-- ===== 3. Opción 2 ===== -->
+    <section id="opcion2" class="seccion">
+      <h2><span>3</span>Opción 2: Blanco, madera y vegetación</h2>
+      <ul class="chips"><li><i style="--c:#F0F0EE"></i>Blanco</li><li><i style="--c:#3A3D41"></i>Grafito</li><li><i style="--c:#A27F65"></i>Listones madera</li><li><i style="--c:#84644B"></i>Bronce-madera</li><li><i style="--c:#6B6E74"></i>Gris mármol</li></ul>
+      <p class="entrada"><strong>Concepto.</strong> Muros blancos con marcos, vigas y jardineras en grafito, un panel de listones tipo madera que organiza el centro de la fachada y puertas en tono bronce-madera. Las jardineras con plantas en el balcón y la azotea suavizan el volumen y dan un aspecto más cálido y moderno.</p>
+      <h3>Paleta y códigos comerciales</h3>
+      <div class="tabla-marco">
+        <table class="paleta">
+          <caption>Paleta de la Opción 2. La columna de color muestra el tono tomado del render.</caption>
+          <thead><tr><th scope="col">Tono del render</th><th scope="col">Elemento</th><th scope="col">Color y código comercial</th><th scope="col">HEX oficial</th><th scope="col">Observación</th></tr></thead>
+          <tbody>
+            <tr>
+              <td data-label="Tono del render"><span class="muestra" style="--c:#F0F0EE" role="img" aria-label="Tono del render #F0F0EE"></span><code class="muestra-hex">#F0F0EE</code></td>
+              <th scope="row">Muros blancos</th>
+              <td data-label="Color y código">Blanco: <button type="button" class="codigo" data-copiar="SW 7005" title="Copiar SW 7005">SW 7005</button> <strong>Pure White</strong> (alterna: <button type="button" class="codigo" data-copiar="SW 7006" title="Copiar SW 7006">SW 7006</button> Extra White)</td>
+              <td data-label="HEX oficial"><span class="sin-hex">—</span><span class="hex hex--extra"><i style="--c:#EDECE6"></i><code>#EDECE6</code><sup>*</sup></span></td>
+              <td data-label="Observación">Látex acrílico para exteriores, acabado satinado o mate.</td>
+            </tr>
+            <tr>
+              <td data-label="Tono del render"><span class="muestra" style="--c:#3A3D41" role="img" aria-label="Tono del render #3A3D41"></span><code class="muestra-hex">#3A3D41</code></td>
+              <th scope="row">Marcos, vigas y jardineras</th>
+              <td data-label="Color y código">Grafito: <button type="button" class="codigo" data-copiar="SW 7069" title="Copiar SW 7069">SW 7069</button> <strong>Iron Ore</strong></td>
+              <td data-label="HEX oficial"><span class="hex"><i style="--c:#434341"></i><code>#434341</code></span></td>
+              <td data-label="Observación">Esmalte para metal y concreto. El render es algo más oscuro; Iron Ore es el código más cercano verificado.</td>
+            </tr>
+            <tr>
+              <td data-label="Tono del render"><span class="muestra" style="--c:#84644B" role="img" aria-label="Tono del render #84644B"></span><code class="muestra-hex">#84644B</code></td>
+              <th scope="row">Puertas y portones</th>
+              <td data-label="Color y código">Bronce-madera: <button type="button" class="codigo" data-copiar="SW 6097" title="Copiar SW 6097">SW 6097</button> <strong>Sturdy Brown</strong> (alterna: <button type="button" class="codigo" data-copiar="SW 6033" title="Copiar SW 6033">SW 6033</button> Bateau Brown)</td>
+              <td data-label="HEX oficial"><span class="hex"><i style="--c:#69482C"></i><code>#69482C</code></span><span class="hex"><i style="--c:#7A5F5A"></i><code>#7A5F5A</code></span></td>
+              <td data-label="Observación">Sturdy Brown es más oscuro y saturado que el render; Bateau Brown es más grisáceo. Probar ambos en muestra.</td>
+            </tr>
+            <tr>
+              <td data-label="Tono del render"><span class="muestra" style="--c:#A27F65" role="img" aria-label="Tono del render #A27F65"></span><code class="muestra-hex">#A27F65</code></td>
+              <th scope="row">Panel de listones</th>
+              <td data-label="Color y código">Madera media (roble o nogal claro)</td>
+              <td data-label="HEX oficial"><span class="sin-hex">—</span></td>
+              <td data-label="Observación">Es un material, no pintura: listones de aluminio o WPC con acabado madera, o madera tratada con barniz. Si se quiere pintar, pedir igualación por colorímetro con muestra física.</td>
+            </tr>
+            <tr>
+              <td data-label="Tono del render"><span class="muestra" style="--c:#6B6E74" role="img" aria-label="Tono del render #6B6E74"></span><code class="muestra-hex">#6B6E74</code></td>
+              <th scope="row">Zócalo planta baja</th>
+              <td data-label="Color y código">Gris piedra: <button type="button" class="codigo" data-copiar="SW 7019" title="Copiar SW 7019">SW 7019</button> <strong>Gauntlet Gray</strong></td>
+              <td data-label="HEX oficial"><span class="hex"><i style="--c:#78736E"></i><code>#78736E</code></span></td>
+              <td data-label="Observación">Referencia de tono; en la imagen es revestimiento gris tipo mármol.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="nota">Toque un código para copiarlo. <sup>*</sup> HEX añadido en esta web (no figura en el documento original), según la ficha en línea de Sherwin-Williams.</p>
+      <h3>Visualizaciones en 3D</h3>
+      <div class="galeria">
+        <figure>
+          <button type="button" class="ampliar" data-grande="img/Opcion_02_de_dia.jpg" data-titulo="Opción 2 · Mediodía">
+            <img src="img/Opcion_02_de_dia.jpg" width="896" height="1200" loading="lazy" alt="Render de la Opción 2 en mediodía">
+          </button>
+          <figcaption><strong>Mediodía</strong>Luz neutra; el verde y la madera se ven frescos.</figcaption>
+        </figure>
+        <figure>
+          <button type="button" class="ampliar" data-grande="img/Opcion_02_atardecer.jpg" data-titulo="Opción 2 · Atardecer">
+            <img src="img/Opcion_02_atardecer.jpg" width="896" height="1200" loading="lazy" alt="Render de la Opción 2 en atardecer">
+          </button>
+          <figcaption><strong>Atardecer</strong>La madera y el bronce ganan calidez.</figcaption>
+        </figure>
+        <figure>
+          <button type="button" class="ampliar" data-grande="img/Opcion_02_de_noche.jpg" data-titulo="Opción 2 · Noche">
+            <img src="img/Opcion_02_de_noche.jpg" width="896" height="1200" loading="lazy" alt="Render de la Opción 2 en noche">
+          </button>
+          <figcaption><strong>Noche</strong>El grafito define la silueta bajo la iluminación.</figcaption>
+        </figure>
+      </div>
+      <p class="pie">Opción 2 en tres momentos del día. Toque una imagen para ampliarla.</p>
+      <h3>Valoración</h3>
+      <div class="dos">
+        <div class="tarjeta tarjeta--si"><h4>Ventajas</h4><ul><li>Aspecto cálido, moderno y más vivo.</li><li>La vegetación y la madera aportan textura.</li><li>Los marcos grafito enmarcan bien las ventanas.</li></ul></div>
+        <div class="tarjeta tarjeta--ojo"><h4>Consideraciones</h4><ul><li>Las jardineras requieren riego y mantenimiento.</li><li>El panel de listones es un material adicional al presupuesto de pintura.</li></ul></div>
+      </div>
+    </section>
+
+    <!-- ===== 4. Comparativa ===== -->
+    <section id="comparativa" class="seccion">
+      <h2><span>4</span>Comparativa de las opciones</h2>
+      <div class="comparador-caja">
+        <div class="comparador" id="comparador" style="--corte:50%">
+          <img id="cmp-2" src="img/Opcion_02_de_dia.jpg" width="896" height="1200" loading="lazy" alt="Opción 2">
+          <img id="cmp-1" class="cmp-arriba" src="img/Opcion_01_de_dia.jpg" width="896" height="1195" loading="lazy" alt="Opción 1">
+          <span class="etiqueta etiqueta--izq">Opción 1</span>
+          <span class="etiqueta etiqueta--der">Opción 2</span>
+          <span class="linea" aria-hidden="true"></span>
+          <input type="range" min="0" max="100" value="50" aria-label="Proporción visible de la Opción 1 frente a la Opción 2">
+        </div>
+        <div class="comparador-ayuda">
+          <p>Deslice sobre la imagen para comparar ambas opciones a la misma hora.</p>
+          <div class="selector selector--hora" data-grupo="comparar" role="group" aria-label="Momento del día a comparar">
+            <button type="button" data-valor="de_dia" aria-pressed="true">Mediodía</button>
+            <button type="button" data-valor="atardecer" aria-pressed="false">Atardecer</button>
+            <button type="button" data-valor="de_noche" aria-pressed="false">Noche</button>
+          </div>
+        </div>
+      </div>
+      <div class="tabla-marco">
+        <table class="resumen">
+          <caption>Resumen comparativo.</caption>
+          <thead><tr><th scope="col">Criterio</th><th scope="col">Opción 1</th><th scope="col">Opción 2</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Estilo</th><td>Sobrio, elegante, de alto contraste</td><td>Cálido, moderno, con vegetación</td></tr>
+            <tr><th scope="row">Colores base</th><td>Blanco, gris piedra, grafito</td><td>Blanco, grafito, bronce-madera</td></tr>
+            <tr><th scope="row">Puertas</th><td>Grafito (SW 7069)</td><td>Bronce-madera (SW 6097)</td></tr>
+            <tr><th scope="row">Material extra</th><td>Revestimiento tipo mármol</td><td>Listones tipo madera y jardineras</td></tr>
+            <tr><th scope="row">Mantenimiento</th><td>Medio (blanco)</td><td>Medio (plantas)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ===== 5. Tacna ===== -->
+    <section id="tacna" class="seccion seccion--tacna">
+      <h2><span>5</span>Qué pintura usar en la costa de Tacna</h2>
+      <p class="entrada">Recomendación principal: <strong>látex 100% acrílico para exteriores, satinado y lavable</strong> en muros, y un <strong>sistema anticorrosivo con acabado resistente al sol</strong> en puertas. La preparación contra sales y humedad importa tanto como la pintura.</p>
+      <p class="aviso">Esta sección es un complemento al documento original. Los datos del clima y de los productos provienen de las fuentes citadas al final; las recomendaciones de sistema son un criterio técnico orientativo que conviene confirmar con el proveedor.</p>
+
+      <h3>El clima que debe resistir</h3>
+      <ul class="datos">
+        <li><b>≈ 40 km</b><span>de la ciudad al océano Pacífico; el centro está a unos 580 m de altitud.</span></li>
+        <li><b>63–80 %</b><span>de humedad relativa media mensual; la más alta en julio y agosto.</span></li>
+        <li><b>Jun–Sep</b><span>época en que pueden formarse neblina y nubes bajas.</span></li>
+        <li><b>≈ 30 mm</b><span>de lluvia al año: el polvo casi no se lava solo.</span></li>
+        <li><b>8,0 kWh/m²</b><span>de energía solar diaria en noviembre, frente a 5,2 en junio.</span></li>
+        <li><b>11–27 °C</b><span>rango habitual de temperatura. Viento predominante del sur.</span></li>
+      </ul>
+      <p>En la práctica, el <strong>sol (radiación UV)</strong> y el <strong>polvo</strong> son los principales enemigos en la ciudad; las sales y la humedad atacan sobre todo muros con salitre y metal sin protección.</p>
+
+      <h3>Sistema recomendado por superficie</h3>
+      <div class="selector" data-grupo="zona" role="group" aria-label="Ubicación de la vivienda">
+        <button type="button" data-valor="ciudad" aria-pressed="true"><b>Ciudad de Tacna</b>Alejada del mar</button>
+        <button type="button" data-valor="litoral" aria-pressed="false"><b>Frente al mar o litoral</b>Brisa marina directa</button>
+      </div>
+
+      <div class="sistemas">
+        <article class="tarjeta">
+          <h4>Muros blancos</h4>
+          <ol>
+            <li><b>Base:</b> en tarrajeo nuevo (esperar 30 días) o superficie alcalina, 2 manos de imprimante para muros. Sobre pintura en mal estado, retirar lo suelto y aplicar sellador. Donde hubo salitre: sellador acrílico antisalitre, después de corregir la humedad.</li>
+            <li><b>Acabado:</b> látex 100% acrílico para exteriores, 2 manos. Satinado se limpia mejor; mate disimula imperfecciones.</li>
+          </ol>
+          <p class="ejemplos"><b>Ejemplos a cotizar:</b> Anypsa Látex Premium Decorlast (acrílico mate; el fabricante declara resistencia UV e intemperie), CPP Duralatex (ficha: resistente a UV), Anypsa Sellador Acrílico Antisalitre, Imprimante y Sellador CPP. Confirme la disponibilidad y pida confirmar en la ficha si el acabado es 100% acrílico o vinil-acrílico.</p>
+        </article>
+        <article class="tarjeta">
+          <h4>Puertas y portones metálicos</h4>
+          <ol data-zona="ciudad">
+            <li><b>Preparación:</b> eliminar óxido y pintura suelta, desengrasar y secar.</li>
+            <li><b>Estándar:</b> 2 manos de anticorrosivo + 2 manos de esmalte apto para exteriores.</li>
+            <li><b>Mayor duración (recomendado por el sol):</b> base epóxica anticorrosiva + poliuretano alifático.</li>
+          </ol>
+          <ol data-zona="litoral" hidden>
+            <li><b>Preparación:</b> lavar con agua dulce para quitar sales, lijar hasta eliminar el óxido, desengrasar y secar.</li>
+            <li><b>Sistema:</b> base epóxica anticorrosiva + poliuretano alifático, con los espesores de la ficha.</li>
+            <li><b>Evitar:</b> anticorrosivo estándar (su ficha CPP lo indica para ambientes urbanos de baja polución) y Esmalte Pintor CPP (no indicado cerca del mar).</li>
+          </ol>
+          <p class="ejemplos">No deje el epóxico como capa final: es sensible a la luz solar y se entiza. No aplique epóxico ni poliuretano sobre esmalte antiguo sin retirarlo o sin aprobación del fabricante. El fierro galvanizado requiere un imprimante específico.</p>
+        </article>
+        <article class="tarjeta">
+          <h4>Marcos, vigas y jardineras</h4>
+          <p><b>Metal:</b> el mismo sistema de las puertas.</p>
+          <p><b>Concreto:</b> sellador + látex acrílico exterior en grafito, o esmalte formulado para concreto con su imprimante.</p>
+          <p><b>Aluminio o PVC:</b> mejor pedirlos ya acabados; para pintarlos se necesita un imprimante de adherencia.</p>
+          <p data-zona="ciudad"><b>Jardineras:</b> impermeabilizar por dentro, dejar drenaje y regar por goteo; el agua filtrada produce salitre y manchas.</p>
+          <p data-zona="litoral" hidden><b>Jardineras:</b> impermeabilizar por dentro, asegurar drenaje, usar riego por goteo y enjuagar con agua dulce las zonas metálicas.</p>
+        </article>
+        <article class="tarjeta">
+          <h4>Zócalo, madera y cielo raso</h4>
+          <p><b>Zócalo con revestimiento:</b> no se pinta; limpiar y revisar juntas.</p>
+          <p><b>Listones:</b> por el sol intenso, el aluminio o WPC pide menos mantenimiento que la madera natural.</p>
+          <p><b>Madera natural:</b> barniz o tinte para exteriores con filtro UV; revisar cada año.</p>
+          <p><b>Cielo raso pintado:</b> látex acrílico sobre base compatible con el material.</p>
+        </article>
+      </div>
+
+      <h3>Consideraciones necesarias</h3>
+      <div class="dos">
+        <div class="tarjeta">
+          <h4>Antes y durante la obra</h4>
+          <ul>
+            <li><b>Salitre:</b> cepillar en seco, hallar y reparar la fuente de humedad, dejar secar. Pintar encima sin corregirla hace que reaparezca.</li>
+            <li><b>Fecha sugerida:</b> entre marzo y mayo, antes de la neblina y con menos radiación que a fin de año.</li>
+            <li><b>Si pinta ahora (noviembre–diciembre):</b> trabajar en las caras con sombra, temprano o al final de la tarde.</li>
+            <li>No pintar con garúa, rocío sobre la superficie, viento con polvo ni sol directo fuerte.</li>
+            <li><b>Altura:</b> usar andamio estable y arnés; mantener distancia de los cables eléctricos.</li>
+          </ul>
+        </div>
+        <div class="tarjeta">
+          <h4>Diseño y mantenimiento</h4>
+          <ul>
+            <li><b>Colores oscuros:</b> Iron Ore (reflectancia ≈ 6) y Sturdy Brown (≈ 8) absorben mucho calor frente a Pure White (≈ 84). Pida tintes para exterior resistentes a UV.</li>
+            <li><b>Sismos:</b> el revestimiento tipo mármol en altura debe instalarlo personal calificado, con adhesivo flexible y anclajes según el fabricante.</li>
+            <li>Lavar la fachada con agua y paño suave cada 3 a 6 meses (CPP Duralatex: recién a las 3 semanas de aplicado).</li>
+            <li>Revisar una vez al año óxido, fisuras, sellos y la parte baja de los portones.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Calculadora de galones -->
+      <h3 class="solo-pantalla">Calculadora de pintura</h3>
+      <form class="calculadora" id="calculadora" novalidate>
+        <label>Área a cubrir (m²)
+          <input type="number" id="calc-area" min="0" step="0.5" inputmode="decimal" placeholder="Ej.: 60">
+        </label>
+        <label>Producto de referencia
+          <select id="calc-producto">
+            <option value="duralatex">CPP Duralatex · 25 m²/gal con 2 manos</option>
+            <option value="sellador">Sellador CPP · 24 m²/gal por mano</option>
+            <option value="anticorrosivo">Anticorrosivo CPP · 60 m²/gal por mano</option>
+          </select>
+        </label>
+        <label>Margen por pérdidas (%)
+          <input type="number" id="calc-margen" min="0" max="100" step="5" value="15" inputmode="numeric">
+        </label>
+        <output id="calc-resultado" aria-live="polite">Ingrese el área para estimar los galones.</output>
+        <p class="nota">Rendimientos teóricos de ficha; el real depende del estado y la textura de la superficie. El anticorrosivo (60 m²/gal a 1 mil de película seca) y el sellador se calculan con 2 manos. Mida el área real restando puertas y ventanas.</p>
+      </form>
+    </section>
+
+    <!-- ===== 6. Compra ===== -->
+    <section id="compra" class="seccion">
+      <h2><span>6</span>Guía para comprar en la tienda</h2>
+      <ol class="pasos">
+        <li><b>Llevar el código.</b> Los códigos <strong>SW</strong> corresponden a la carta de Sherwin-Williams.</li>
+        <li><b>Si no hay esa marca.</b> Llevar el código y el HEX de esta propuesta y pedir una <em>igualación en el colorímetro</em> de la marca local (por ejemplo, CPP, Vencedor o Anypsa; no se verificó su stock). Lo ideal es llevar un trozo de muestra física.</li>
+        <li><b>Tipo de producto.</b>
+          <ul>
+            <li>Muros: látex acrílico para exteriores, lavable, 2 manos.</li>
+            <li>Puertas metálicas: base anticorrosiva y esmalte sintético o poliuretano, 2 manos.</li>
+            <li>Marcos y vigas: esmalte para metal o concreto según el soporte.</li>
+            <li>Madera: barniz o tinte para exteriores con filtro UV.</li>
+          </ul>
+        </li>
+        <li><b>Preparación.</b> Limpiar, resanar fisuras y aplicar sellador antes de pintar.</li>
+        <li><b>Prueba de color.</b> Pintar una muestra de unos 50 cm × 50 cm y observarla en la mañana, tarde y noche antes de comprar todo.</li>
+      </ol>
+      <p class="aviso">Los colores de los renders y de la pantalla no son idénticos a la pintura real. Los códigos comerciales son la referencia más cercana, no una coincidencia exacta; la decisión final debe tomarse con la muestra física.</p>
+    </section>
+
+    <!-- ===== 7. Conclusión ===== -->
+    <section id="conclusion" class="seccion">
+      <h2><span>7</span>Conclusión</h2>
+      <p class="entrada">Ambas propuestas son viables. La <strong>Opción 1</strong> es la más sobria y de menor variedad de colores, pero depende de un revestimiento tipo mármol para lograr su efecto. La <strong>Opción 2</strong> es más cálida y moderna, con panel de madera y vegetación, a cambio de más mantenimiento. Se sugiere decidir tras revisar los renders del atardecer y de la noche, donde más se diferencian.</p>
+      <button type="button" class="boton" id="imprimir">Imprimir o guardar en PDF</button>
+
+      <details class="fuentes">
+        <summary>Fuentes de la sección de Tacna y de los colores</summary>
+        <ul>
+          <li><a href="https://www.climasyviajes.com/clima/peru/tacna">Climas y Viajes: clima en Tacna</a></li>
+          <li><a href="https://es.weatherspark.com/y/26549/Clima-promedio-en-Tacna-Per%C3%BA-durante-todo-el-a%C3%B1o">Weather Spark: clima promedio en Tacna</a></li>
+          <li><a href="https://andina.pe/agencia/noticia-senamhi-advierte-deficit-precipitaciones-y-niveles-extremos-radiacion-tacna-1051947.aspx">Andina / Senamhi: radiación en Tacna (nov. 2025)</a></li>
+          <li><a href="https://www.cpp.com.pe/public/ficha-tecnica/pinturas-cpp-latex-duralatex-ficha-tecnica.pdf">CPP: ficha técnica Duralatex</a></li>
+          <li><a href="https://www.cpp.com.pe/public/ficha-tecnica/sellador-cpp-fichatecnica.pdf">CPP: ficha técnica Sellador</a></li>
+          <li><a href="https://www.cpp.com.pe/public/ficha-tecnica/ANTICORROSIVO.pdf">CPP: ficha técnica Anticorrosivo Standard</a></li>
+          <li><a href="https://res.cloudinary.com/dkjzfgwba/image/upload/fl_attachment/ESMALTE-PINTOR-CPP_FT_wivu0z.pdf">CPP: ficha técnica Esmalte Pintor</a></li>
+          <li><a href="https://www.anypsa.com.pe/linea-decorativa/latex-acabados/latex-premium-decorlast">Anypsa: Látex Premium Decorlast</a></li>
+          <li><a href="https://www.anypsa.com.pe/linea-decorativa/latex-sellador-para-muros/sellador-acrilico-antisalitre">Anypsa: Sellador Acrílico Antisalitre</a></li>
+          <li><a href="https://www.anypsa.com.pe/linea-marina/acabado/esmalte-epoxico-alta-duracion">Anypsa: Esmalte Epóxico (sensibilidad al sol)</a></li>
+          <li><a href="https://www.sherwin-williams.com/sherwinwilliams/SW7005-pure-white">Sherwin-Williams: Pure White SW 7005</a></li>
+          <li><a href="https://plan-home.com/color/sherwin-williams-iron-ore-7069">Plan-Home: Iron Ore</a>, <a href="https://plan-home.com/color/gauntlet-gray-sw-7019">Gauntlet Gray</a></li>
+          <li><a href="https://paintcolorconsultants.com/database/sw-turkish-coffee">Turkish Coffee</a>, <a href="https://paintcolorconsultants.com/database/sw-sturdy-brown">Sturdy Brown</a>, <a href="https://paintcolorconsultants.com/database/sw-bateau-brown">Bateau Brown</a></li>
+        </ul>
+      </details>
+    </section>
+  </main>
+
+  <footer class="pie-pagina">Propuesta de diseño de pintura · Vivienda familiar · Preparado para Orestes Jinchuna</footer>
+
+  <!-- ===== Visor ampliado ===== -->
+  <dialog id="lightbox" aria-labelledby="lightbox-titulo">
+    <div class="lightbox-barra">
+      <p id="lightbox-titulo"></p>
+      <button type="button" id="lightbox-cerrar">Cerrar</button>
+    </div>
+    <img id="lightbox-img" alt="">
+  </dialog>
+
+  <p class="toast" id="toast" role="status"></p>
+</body>
+</html>

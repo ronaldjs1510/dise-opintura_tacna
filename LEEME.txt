@@ -1,0 +1,16 @@
+PROPUESTA DE PINTURA · FACHADA Y PUERTAS
+
+Cómo abrir: descomprimir la carpeta y hacer doble clic en index.html.
+No requiere servidor ni internet (internet solo para los enlaces de fuentes).
+
+Estructura
+  index.html        Contenido y estructura de la página
+  css/styles.css    Diseño, adaptación a celular e impresión
+  js/script.js      Visor, comparador, calculadora, copiar códigos, ampliar imágenes, menú
+  img/              Los 6 renders (2 opciones x mediodía, atardecer y noche)
+
+Cambios frecuentes
+  Textos y tablas ........ index.html
+  Colores de la web ...... variables al inicio de css/styles.css
+  Reemplazar un render ... guardar en img/ con el mismo nombre
+  Rendimientos ........... objeto PRODUCTOS en js/script.js (y las opciones en index.html)
